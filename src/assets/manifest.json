@@ -1,0 +1,197 @@
+{
+  "__file_desc": "推箱子游戏素材清单 - free-retro-tiny-farm 像素农场素材包",
+  "version": "1.0.0",
+  "pack_id": "free-retro-tiny-farm",
+  "pack_path": "free-retro-tiny-farm",
+  "format": "mixed_individual_pngs",
+  "game_type": "推箱子 (Sokoban)",
+  "description": "复古像素农场风格素材包，包含俯视角地图瓦片集、四向角色动画、拟态箱子精灵，适用于推箱子益智游戏",
+  "tilesheet": {
+    "id": "tileset",
+    "file": "free-retro-tiny-farm/2_Standart/5_Tiles/TileSet.png",
+    "tile_width": 8,
+    "tile_height": 8,
+    "columns": 13,
+    "rows": 13,
+    "total_tiles": 169,
+    "image_width": 104,
+    "image_height": 104,
+    "spacing": 0,
+    "margin": 0,
+    "frame_formula": "frame_index = row * 13 + col (0-indexed)"
+  },
+  "sokoban_tile_map": {
+    "Floor": {
+      "tile_type": 0,
+      "frame": 26,
+      "col": 0,
+      "row": 2,
+      "desc": "浅色空地瓦片，可通行区域，几乎无纹理"
+    },
+    "Wall": {
+      "tile_type": 1,
+      "frame": 1,
+      "col": 1,
+      "row": 0,
+      "desc": "深色砖墙瓦片，不可通行障碍物",
+      "alternatives": [15, 14, 2]
+    },
+    "Player": {
+      "tile_type": 2,
+      "frame": 80,
+      "col": 2,
+      "row": 6,
+      "desc": "玩家角色（TileSet内8x8小人），推荐使用独立精灵文件获得更好效果",
+      "preferred_sprite": "player_down_idle"
+    },
+    "Box": {
+      "tile_type": 3,
+      "frame": 55,
+      "col": 3,
+      "row": 4,
+      "desc": "板条箱/木箱，可被推动的物体",
+      "alternatives": [56, 42, 68]
+    },
+    "Target": {
+      "tile_type": 4,
+      "frame": 43,
+      "col": 4,
+      "row": 3,
+      "desc": "目标点标记，空心圆形或星形轮廓，箱子需到达的位置",
+      "alternatives": [30, 56, 44]
+    },
+    "PlayerOnTarget": {
+      "tile_type": 5,
+      "frame": 82,
+      "col": 4,
+      "row": 6,
+      "desc": "玩家站在目标点上的状态",
+      "preferred_sprite": "player_down_idle"
+    },
+    "BoxOnTarget": {
+      "tile_type": 6,
+      "frame": 57,
+      "col": 5,
+      "row": 4,
+      "desc": "箱子已放置在目标点上的高亮状态",
+      "alternatives": [44, 70, 58]
+    },
+    "WallBrick": {
+      "tile_type": null,
+      "frame": 15,
+      "col": 2,
+      "row": 1,
+      "desc": "砖块交错纹理墙壁变体，可替代主墙壁瓦片"
+    },
+    "FloorDark": {
+      "tile_type": null,
+      "frame": 40,
+      "col": 1,
+      "row": 3,
+      "desc": "深色地板/阴影地板，用于区分地图外部区域"
+    }
+  },
+  "character_sprites": {
+    "player_down_idle": {
+      "file": "free-retro-tiny-farm/2_Standart/1_Character/D_Idle.png",
+      "frame_width": 24,
+      "frame_height": 24,
+      "frame_count": 2,
+      "direction": "down",
+      "animation": "idle",
+      "desc": "玩家向下待机动画，2帧循环"
+    },
+    "player_side_idle": {
+      "file": "free-retro-tiny-farm/2_Standart/1_Character/S_Idle.png",
+      "frame_width": 24,
+      "frame_height": 24,
+      "frame_count": 2,
+      "direction": "side",
+      "animation": "idle",
+      "desc": "玩家侧面待机动画，2帧循环"
+    },
+    "player_up_idle": {
+      "file": "free-retro-tiny-farm/2_Standart/1_Character/U_Idle.png",
+      "frame_width": 24,
+      "frame_height": 24,
+      "frame_count": 2,
+      "direction": "up",
+      "animation": "idle",
+      "desc": "玩家向上待机动画，2帧循环"
+    },
+    "player_down_run": {
+      "file": "free-retro-tiny-farm/2_Standart/1_Character/D_Run.png",
+      "frame_width": 24,
+      "frame_height": 24,
+      "frame_count": 4,
+      "direction": "down",
+      "animation": "run",
+      "desc": "玩家向下移动动画，4帧循环"
+    },
+    "player_side_run": {
+      "file": "free-retro-tiny-farm/2_Standart/1_Character/S_Run.png",
+      "frame_width": 24,
+      "frame_height": 24,
+      "frame_count": 4,
+      "direction": "side",
+      "animation": "run",
+      "desc": "玩家侧面移动动画，4帧循环（左右翻转复用）"
+    },
+    "player_up_run": {
+      "file": "free-retro-tiny-farm/2_Standart/1_Character/U_Run.png",
+      "frame_width": 24,
+      "frame_height": 24,
+      "frame_count": 4,
+      "direction": "up",
+      "animation": "run",
+      "desc": "玩家向上移动动画，4帧循环"
+    }
+  },
+  "box_sprites": {
+    "mimic_box": {
+      "file": "free-retro-tiny-farm/2_Standart/3_Enemies/4_Mimic/Mimic.png",
+      "frame_width": 16,
+      "frame_height": 16,
+      "frame_count": 2,
+      "desc": "拟态箱子精灵，16x16像素，2帧动画，可用作推箱子中的箱子"
+    },
+    "mimic_idle": {
+      "file": "free-retro-tiny-farm/2_Standart/3_Enemies/4_Mimic/Idle.png",
+      "frame_width": 8,
+      "frame_height": 8,
+      "frame_count": 2,
+      "desc": "拟态箱子待机动画，8x8像素，2帧"
+    }
+  },
+  "phaser_config": {
+    "recommended_tile_size": 48,
+    "note": "游戏渲染时建议将8x8瓦片放大6倍至48x48显示，角色精灵24x24放大2倍至48x48",
+    "load_code": "// 加载地图瓦片集\nthis.load.spritesheet('tileset', 'assets/free-retro-tiny-farm/2_Standart/5_Tiles/TileSet.png', { frameWidth: 8, frameHeight: 8 });\n// 加载玩家角色精灵（四向）\nthis.load.spritesheet('player_down_idle', 'assets/free-retro-tiny-farm/2_Standart/1_Character/D_Idle.png', { frameWidth: 24, frameHeight: 24 });\nthis.load.spritesheet('player_side_idle', 'assets/free-retro-tiny-farm/2_Standart/1_Character/S_Idle.png', { frameWidth: 24, frameHeight: 24 });\nthis.load.spritesheet('player_up_idle', 'assets/free-retro-tiny-farm/2_Standart/1_Character/U_Idle.png', { frameWidth: 24, frameHeight: 24 });\nthis.load.spritesheet('player_down_run', 'assets/free-retro-tiny-farm/2_Standart/1_Character/D_Run.png', { frameWidth: 24, frameHeight: 24 });\nthis.load.spritesheet('player_side_run', 'assets/free-retro-tiny-farm/2_Standart/1_Character/S_Run.png', { frameWidth: 24, frameHeight: 24 });\nthis.load.spritesheet('player_up_run', 'assets/free-retro-tiny-farm/2_Standart/1_Character/U_Run.png', { frameWidth: 24, frameHeight: 24 });\n// 加载箱子精灵\nthis.load.spritesheet('mimic_box', 'assets/free-retro-tiny-farm/2_Standart/3_Enemies/4_Mimic/Mimic.png', { frameWidth: 16, frameHeight: 16 });",
+    "tilemap_usage": "// 推箱子地图渲染示例（使用Phaser静态瓦片组）\nconst TILE_SIZE = 48; // 渲染尺寸（8x8原始 * 6倍缩放）\nconst TILE_FRAMES = {\n  0: 26,  // Floor 空地\n  1: 1,   // Wall 墙壁\n  4: 43,  // Target 目标点\n  6: 57   // BoxOnTarget 箱子在目标点\n};\n// 渲染地图瓦片\nfor (let y = 0; y < mapHeight; y++) {\n  for (let x = 0; x < mapWidth; x++) {\n    const tileType = map[y][x];\n    const frame = TILE_FRAMES[tileType] ?? 26;\n    const tile = this.add.image(x * TILE_SIZE, y * TILE_SIZE, 'tileset', frame);\n    tile.setScale(6); // 8px * 6 = 48px\n    tile.setOrigin(0, 0);\n  }\n}",
+    "player_sprite_usage": "// 创建玩家精灵（使用独立精灵文件）\nconst player = this.add.sprite(playerX * TILE_SIZE, playerY * TILE_SIZE, 'player_down_idle', 0);\nplayer.setScale(2); // 24px * 2 = 48px\nplayer.setOrigin(0, 0);\n// 创建玩家动画\nthis.anims.create({ key: 'walk_down', frames: this.anims.generateFrameNumbers('player_down_run', { start: 0, end: 3 }), frameRate: 8, repeat: -1 });\nthis.anims.create({ key: 'walk_up', frames: this.anims.generateFrameNumbers('player_up_run', { start: 0, end: 3 }), frameRate: 8, repeat: -1 });\nthis.anims.create({ key: 'walk_left', frames: this.anims.generateFrameNumbers('player_side_run', { start: 0, end: 3 }), frameRate: 8, repeat: -1 });\nthis.anims.create({ key: 'walk_right', frames: this.anims.generateFrameNumbers('player_side_run', { start: 0, end: 3 }), frameRate: 8, repeat: -1 });\n// 移动时播放动画，停止时显示待机帧\nplayer.play('walk_down'); // 移动时\nplayer.setFrame(0);       // 停止时",
+    "box_sprite_usage": "// 创建箱子精灵（使用TileSet瓦片）\nconst box = this.add.image(boxX * TILE_SIZE, boxY * TILE_SIZE, 'tileset', 55);\nbox.setScale(6);\nbox.setOrigin(0, 0);\n// 箱子到达目标点时切换帧\nbox.setFrame(57); // BoxOnTarget",
+    "flip_for_left": "// 向左移动时翻转侧面精灵\nplayer.setFlipX(true);  // 向左\nplayer.setFlipX(false); // 向右",
+    "frame_formula": "frame_index = row * 13 + col (0-indexed, TileSet 13列)"
+  },
+  "view_image_result": {
+    "generated": "2026-05-26",
+    "source_image": "free-retro-tiny-farm/2_Standart/5_Tiles/TileSet.png",
+    "tile_width": 8,
+    "tile_height": 8,
+    "columns": 13,
+    "rows": 13,
+    "total_tiles": 169,
+    "identified_tiles": {
+      "wall": { "frame": 1, "col": 1, "row": 0, "confidence": "high", "desc": "实心填充方块，深色砖墙纹理，边缘清晰" },
+      "floor": { "frame": 26, "col": 0, "row": 2, "confidence": "high", "desc": "空白/浅色地板瓦片，几乎无纹理或极淡点状纹理" },
+      "wall_brick": { "frame": 15, "col": 2, "row": 1, "confidence": "medium", "desc": "砖块交错排列纹理，适合作为实体墙壁变体" },
+      "floor_dark": { "frame": 40, "col": 1, "row": 3, "confidence": "medium", "desc": "深色地板/阴影地板，用于区分可行走区域与外部" },
+      "wall_corner": { "frame": 4, "col": 4, "row": 0, "confidence": "low", "desc": "角落墙壁瓦片，L形或圆角边缘，用于地图边界转角" },
+      "crate": { "frame": 55, "col": 3, "row": 4, "confidence": "medium", "desc": "板条箱/木箱形状，带十字或边框线条的方形容器" },
+      "crate_on_goal": { "frame": 57, "col": 5, "row": 4, "confidence": "medium", "desc": "板条箱放置在目标点上的高亮状态，带内部标记" },
+      "goal": { "frame": 43, "col": 4, "row": 3, "confidence": "medium", "desc": "目标点标记，圆形或星形轮廓，空心提示放置位置" },
+      "player_tile": { "frame": 80, "col": 2, "row": 6, "confidence": "high", "desc": "人形角色正面站立，8×8 像素小人轮廓" },
+      "player_on_goal_tile": { "frame": 82, "col": 4, "row": 6, "confidence": "low", "desc": "角色站在目标点上的状态，人形叠加目标标记" }
+    }
+  }
+}

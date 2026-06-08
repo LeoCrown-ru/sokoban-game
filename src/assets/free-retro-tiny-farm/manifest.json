@@ -1,0 +1,684 @@
+{
+  "__file_desc": "TODO: free-retro-tiny-farm 单图素材清单",
+  "version": "1.0.0",
+  "pack_id": "free-retro-tiny-farm",
+  "pack_path": "free-retro-tiny-farm",
+  "format": "individual_pngs",
+  "description": "TODO: 描述 free-retro-tiny-farm 素材包内容",
+  "png_dir": "2_Standart",
+  "assets": [
+    {
+      "id": "1_character_animationlist",
+      "file": "2_Standart/1_Character/AnimationList.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "像素人物角色动画帧序列表"
+    },
+    {
+      "id": "1_character_d_attack",
+      "file": "2_Standart/1_Character/D_Attack.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "蓝色像素战士（攻击动作序列帧）"
+    },
+    {
+      "id": "1_character_d_fishing",
+      "file": "2_Standart/1_Character/D_Fishing.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "钓鱼角色（像素人物钓鱼动作sprite）"
+    },
+    {
+      "id": "1_character_d_hurt",
+      "file": "2_Standart/1_Character/D_Hurt.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "像素角色（受伤状态受击动画）"
+    },
+    {
+      "id": "1_character_d_idle",
+      "file": "2_Standart/1_Character/D_Idle.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "像素小人（站立待机动画帧）"
+    },
+    {
+      "id": "1_character_d_mine",
+      "file": "2_Standart/1_Character/D_Mine.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "矿工角色（采矿作业的游戏人物）"
+    },
+    {
+      "id": "1_character_d_pickup",
+      "file": "2_Standart/1_Character/D_PickUp.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "红蓝像素人物（角色拾取/选择图标）"
+    },
+    {
+      "id": "1_character_d_run",
+      "file": "2_Standart/1_Character/D_Run.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "蓝色小人（奔跑动画帧序列）"
+    },
+    {
+      "id": "1_character_d_squat",
+      "file": "2_Standart/1_Character/D_Squat.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "红色角色蹲下（蹲姿动作帧）"
+    },
+    {
+      "id": "1_character_d_throw",
+      "file": "2_Standart/1_Character/D_Throw.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "红色角色（下投技动作帧）"
+    },
+    {
+      "id": "1_character_death",
+      "file": "2_Standart/1_Character/Death.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "角色死亡图标（表示生命耗尽状态）"
+    },
+    {
+      "id": "1_character_s_attack",
+      "file": "2_Standart/1_Character/S_Attack.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "角色攻击动作序列（像素风战斗动画帧）"
+    },
+    {
+      "id": "1_character_s_fishing",
+      "file": "2_Standart/1_Character/S_Fishing.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "钓鱼角色（玩家钓鱼动作动画素材）"
+    },
+    {
+      "id": "1_character_s_hurt",
+      "file": "2_Standart/1_Character/S_Hurt.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "像素角色（受伤状态动画帧）"
+    },
+    {
+      "id": "1_character_s_idle",
+      "file": "2_Standart/1_Character/S_Idle.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "像素小人（静止待机动画帧）"
+    },
+    {
+      "id": "1_character_s_mine",
+      "file": "2_Standart/1_Character/S_Mine.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "矿工角色（采矿作业的游戏人物精灵）"
+    },
+    {
+      "id": "1_character_s_pickup",
+      "file": "2_Standart/1_Character/S_PickUp.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "游戏素材（s pickup）"
+    },
+    {
+      "id": "1_character_s_run",
+      "file": "2_Standart/1_Character/S_Run.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "小人奔跑动画帧（角色跑步动作序列）"
+    },
+    {
+      "id": "1_character_s_squat",
+      "file": "2_Standart/1_Character/S_Squat.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "像素小人（蹲姿动作帧）"
+    },
+    {
+      "id": "1_character_s_throw",
+      "file": "2_Standart/1_Character/S_Throw.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "像素角色投掷动作（攻击动画帧）"
+    },
+    {
+      "id": "1_character_tools",
+      "file": "2_Standart/1_Character/Tools.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "角色工具栏（含人物及道具选择图标）"
+    },
+    {
+      "id": "1_character_u_attack",
+      "file": "2_Standart/1_Character/U_Attack.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "蓝色小人角色（攻击动作帧动画）"
+    },
+    {
+      "id": "1_character_u_fishing",
+      "file": "2_Standart/1_Character/U_Fishing.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "钓鱼人物角色（像素风钓鱼动作角色）"
+    },
+    {
+      "id": "1_character_u_hurt",
+      "file": "2_Standart/1_Character/U_Hurt.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "受伤角色（像素人物受击受伤状态图标）"
+    },
+    {
+      "id": "1_character_u_idle",
+      "file": "2_Standart/1_Character/U_Idle.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "像素小人（站立待机动画帧）"
+    },
+    {
+      "id": "1_character_u_mine",
+      "file": "2_Standart/1_Character/U_Mine.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "矿工角色（采矿作业用玩家角色）"
+    },
+    {
+      "id": "1_character_u_pickup",
+      "file": "2_Standart/1_Character/U_PickUp.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "红蓝小人（玩家角色拾取状态图标）"
+    },
+    {
+      "id": "1_character_u_run",
+      "file": "2_Standart/1_Character/U_Run.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "蓝红小人（奔跑动画序列帧）"
+    },
+    {
+      "id": "1_character_u_squat",
+      "file": "2_Standart/1_Character/U_Squat.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "红帽角色（蹲下动作帧）"
+    },
+    {
+      "id": "1_character_u_throw",
+      "file": "2_Standart/1_Character/U_Throw.png",
+      "type": "1_character",
+      "frames": 1,
+      "description": "红色角色上投动作（格斗游戏投技动画帧）"
+    },
+    {
+      "id": "2_animals_animals",
+      "file": "2_Standart/2_Animals/Animals.png",
+      "type": "2_animals",
+      "frames": 1,
+      "description": "像素动物角色（游戏精灵图集）"
+    },
+    {
+      "id": "2_animals_butterfly_fly",
+      "file": "2_Standart/2_Animals/Butterfly_Fly.png",
+      "type": "2_animals",
+      "frames": 1,
+      "description": "蝴蝶（飞行动画像素图标）"
+    },
+    {
+      "id": "2_animals_chick_run",
+      "file": "2_Standart/2_Animals/Chick_run.png",
+      "type": "2_animals",
+      "frames": 1,
+      "description": "小鸡（奔跑动画像素角色）"
+    },
+    {
+      "id": "2_animals_chicken_hatch",
+      "file": "2_Standart/2_Animals/Chicken_hatch.png",
+      "type": "2_animals",
+      "frames": 1,
+      "description": "小鸡破壳（孵化动画图标）"
+    },
+    {
+      "id": "2_animals_chicken_idle",
+      "file": "2_Standart/2_Animals/Chicken_idle.png",
+      "type": "2_animals",
+      "frames": 1,
+      "description": "像素小鸡（待机动画角色）"
+    },
+    {
+      "id": "2_animals_chicken_run",
+      "file": "2_Standart/2_Animals/Chicken_run.png",
+      "type": "2_animals",
+      "frames": 1,
+      "description": "奔跑小鸡（动物角色动态素材）"
+    },
+    {
+      "id": "2_animals_cow_run",
+      "file": "2_Standart/2_Animals/Cow_run.png",
+      "type": "2_animals",
+      "frames": 1,
+      "description": "奔跑的像素牛（动物行走动画素材）"
+    },
+    {
+      "id": "2_animals_crab_run",
+      "file": "2_Standart/2_Animals/Crab_run.png",
+      "type": "2_animals",
+      "frames": 1,
+      "description": "螃蟹（奔跑动画帧，像素风格）"
+    },
+    {
+      "id": "2_animals_pig_run",
+      "file": "2_Standart/2_Animals/Pig_run.png",
+      "type": "2_animals",
+      "frames": 1,
+      "description": "奔跑的猪（游戏角色动画）"
+    },
+    {
+      "id": "2_animals_piglet_run",
+      "file": "2_Standart/2_Animals/Piglet_run.png",
+      "type": "2_animals",
+      "frames": 1,
+      "description": "奔跑小猪（像素动物角色动画）"
+    },
+    {
+      "id": "3_enemies_1_goblin_d_idle",
+      "file": "2_Standart/3_Enemies/1_Goblin/D_Idle.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "绿色哥布林（像素敌人待机动画）"
+    },
+    {
+      "id": "3_enemies_1_goblin_d_run",
+      "file": "2_Standart/3_Enemies/1_Goblin/D_Run.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "绿色哥布林（奔跑动画帧）"
+    },
+    {
+      "id": "3_enemies_1_goblin_goblin",
+      "file": "2_Standart/3_Enemies/1_Goblin/Goblin.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "哥布林（敌人角色动画帧）"
+    },
+    {
+      "id": "3_enemies_1_goblin_s_idle",
+      "file": "2_Standart/3_Enemies/1_Goblin/S_Idle.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "绿色哥布林（像素游戏敌人idle待机动画）"
+    },
+    {
+      "id": "3_enemies_1_goblin_s_run",
+      "file": "2_Standart/3_Enemies/1_Goblin/S_Run.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "哥布林（奔跑动画帧序列）"
+    },
+    {
+      "id": "3_enemies_1_goblin_u_idle",
+      "file": "2_Standart/3_Enemies/1_Goblin/U_Idle.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "绿色哥布林（像素敌人待机动画）"
+    },
+    {
+      "id": "3_enemies_1_goblin_u_run",
+      "file": "2_Standart/3_Enemies/1_Goblin/U_Run.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "绿色哥布林（向上奔跑动画帧）"
+    },
+    {
+      "id": "3_enemies_2_skeleton_d_idle",
+      "file": "2_Standart/3_Enemies/2_Skeleton/D_Idle.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "骷髅敌人（像素游戏待机动画）"
+    },
+    {
+      "id": "3_enemies_2_skeleton_d_run",
+      "file": "2_Standart/3_Enemies/2_Skeleton/D_Run.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "骷髅敌人（奔跑动画帧）"
+    },
+    {
+      "id": "3_enemies_2_skeleton_s_idle",
+      "file": "2_Standart/3_Enemies/2_Skeleton/S_Idle.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "骷髅敌人（像素游戏待机动画）"
+    },
+    {
+      "id": "3_enemies_2_skeleton_s_run",
+      "file": "2_Standart/3_Enemies/2_Skeleton/S_Run.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "骷髅敌人（奔跑动画序列帧）"
+    },
+    {
+      "id": "3_enemies_2_skeleton_skeleton",
+      "file": "2_Standart/3_Enemies/2_Skeleton/Skeleton.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "骷髅敌人（像素风格战斗角色）"
+    },
+    {
+      "id": "3_enemies_2_skeleton_u_idle",
+      "file": "2_Standart/3_Enemies/2_Skeleton/U_Idle.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "骷髅敌人（像素游戏向上待机动画）"
+    },
+    {
+      "id": "3_enemies_2_skeleton_u_run",
+      "file": "2_Standart/3_Enemies/2_Skeleton/U_Run.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "骷髅敌人（向上奔跑动画帧）"
+    },
+    {
+      "id": "3_enemies_3_elder_d_idle",
+      "file": "2_Standart/3_Enemies/3_Elder/D_Idle.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "长者敌人（像素游戏敌方角色待机动画）"
+    },
+    {
+      "id": "3_enemies_3_elder_d_run",
+      "file": "2_Standart/3_Enemies/3_Elder/D_Run.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "长老敌人（奔跑动画序列帧）"
+    },
+    {
+      "id": "3_enemies_3_elder_elder",
+      "file": "2_Standart/3_Enemies/3_Elder/Elder.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "长老角色（敌方精灵图，含多帧动画）"
+    },
+    {
+      "id": "3_enemies_3_elder_s_idle",
+      "file": "2_Standart/3_Enemies/3_Elder/S_Idle.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "长老角色（敌人静止待机像素sprite）"
+    },
+    {
+      "id": "3_enemies_3_elder_s_run",
+      "file": "2_Standart/3_Enemies/3_Elder/S_Run.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "长者角色（奔跑动画序列）"
+    },
+    {
+      "id": "3_enemies_3_elder_u_idle",
+      "file": "2_Standart/3_Enemies/3_Elder/U_Idle.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "长老敌人（像素角色待机动画）"
+    },
+    {
+      "id": "3_enemies_3_elder_u_run",
+      "file": "2_Standart/3_Enemies/3_Elder/U_Run.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "长者敌人（奔跑动画帧）"
+    },
+    {
+      "id": "3_enemies_4_mimic_attack",
+      "file": "2_Standart/3_Enemies/4_Mimic/Attack.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "拟态箱子（攻击动画像素图）"
+    },
+    {
+      "id": "3_enemies_4_mimic_idle",
+      "file": "2_Standart/3_Enemies/4_Mimic/Idle.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "拟态怪（像素敌人静止待机动画）"
+    },
+    {
+      "id": "3_enemies_4_mimic_mimic",
+      "file": "2_Standart/3_Enemies/4_Mimic/Mimic.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "拟态箱子（敌人/伪装成宝箱的怪物）"
+    },
+    {
+      "id": "3_enemies_5_slime_attack",
+      "file": "2_Standart/3_Enemies/5_Slime/Attack.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "史莱姆（攻击动画像素敌人）"
+    },
+    {
+      "id": "3_enemies_5_slime_idle",
+      "file": "2_Standart/3_Enemies/5_Slime/Idle.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "史莱姆（像素敌人待机动画）"
+    },
+    {
+      "id": "3_enemies_5_slime_slime",
+      "file": "2_Standart/3_Enemies/5_Slime/Slime.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "红色史莱姆（敌人角色像素图）"
+    },
+    {
+      "id": "3_enemies_6_eye_down",
+      "file": "2_Standart/3_Enemies/6_Eye/Down.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "独眼怪（向下看的敌人角色）"
+    },
+    {
+      "id": "3_enemies_6_eye_eye",
+      "file": "2_Standart/3_Enemies/6_Eye/Eye.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "三只独眼怪（游戏敌人角色）"
+    },
+    {
+      "id": "3_enemies_6_eye_side",
+      "file": "2_Standart/3_Enemies/6_Eye/Side.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "独眼怪（侧视图敌人角色）"
+    },
+    {
+      "id": "3_enemies_6_eye_up",
+      "file": "2_Standart/3_Enemies/6_Eye/Up.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "独眼怪物（向上看的敌人角色）"
+    },
+    {
+      "id": "3_enemies_enemies",
+      "file": "2_Standart/3_Enemies/Enemies.png",
+      "type": "3_enemies",
+      "frames": 1,
+      "description": "多种像素敌人精灵表（游戏素材）"
+    },
+    {
+      "id": "4_gui_effects_float",
+      "file": "2_Standart/4_GUI/Effects/Float.png",
+      "type": "4_gui",
+      "frames": 1,
+      "description": "红色粒子特效（漂浮动画效果）"
+    },
+    {
+      "id": "4_gui_effects_heart",
+      "file": "2_Standart/4_GUI/Effects/Heart.png",
+      "type": "4_gui",
+      "frames": 1,
+      "description": "红心图标（游戏生命值/爱心UI元素）"
+    },
+    {
+      "id": "4_gui_effects_ripples",
+      "file": "2_Standart/4_GUI/Effects/Ripples.png",
+      "type": "4_gui",
+      "frames": 1,
+      "description": "白色波纹线条（水面涟漪特效）"
+    },
+    {
+      "id": "4_gui_effects_shine",
+      "file": "2_Standart/4_GUI/Effects/Shine.png",
+      "type": "4_gui",
+      "frames": 1,
+      "description": "光效粒子（GUI界面发光特效）"
+    },
+    {
+      "id": "4_gui_effects_spark",
+      "file": "2_Standart/4_GUI/Effects/Spark.png",
+      "type": "4_gui",
+      "frames": 1,
+      "description": "黄色火花粒子（GUI特效/魔法闪光效果）"
+    },
+    {
+      "id": "4_gui_effects_water",
+      "file": "2_Standart/4_GUI/Effects/Water.png",
+      "type": "4_gui",
+      "frames": 1,
+      "description": "水滴（游戏UI水元素效果）"
+    },
+    {
+      "id": "4_gui_effects",
+      "file": "2_Standart/4_GUI/Effects.png",
+      "type": "4_gui",
+      "frames": 1,
+      "description": "红色小球（GUI特效/粒子效果）"
+    },
+    {
+      "id": "4_gui_gui",
+      "file": "2_Standart/4_GUI/GUI.png",
+      "type": "4_gui",
+      "frames": 1,
+      "description": "文本框与按钮（UI界面组件）"
+    },
+    {
+      "id": "4_gui_iconset",
+      "file": "2_Standart/4_GUI/IconSet.png",
+      "type": "4_gui",
+      "frames": 1,
+      "description": "像素风格GUI图标集（游戏界面功能按钮）"
+    },
+    {
+      "id": "5_tiles_tileset",
+      "file": "2_Standart/5_Tiles/TileSet.png",
+      "type": "5_tiles",
+      "frames": 1,
+      "description": "像素游戏地图瓦片集（建筑/树木/地形素材）"
+    }
+  ],
+  "categories": {
+    "1_character": [
+      "1_character_animationlist",
+      "1_character_d_attack",
+      "1_character_d_fishing",
+      "1_character_d_hurt",
+      "1_character_d_idle",
+      "1_character_d_mine",
+      "1_character_d_pickup",
+      "1_character_d_run",
+      "1_character_d_squat",
+      "1_character_d_throw",
+      "1_character_death",
+      "1_character_s_attack",
+      "1_character_s_fishing",
+      "1_character_s_hurt",
+      "1_character_s_idle",
+      "1_character_s_mine",
+      "1_character_s_pickup",
+      "1_character_s_run",
+      "1_character_s_squat",
+      "1_character_s_throw",
+      "1_character_tools",
+      "1_character_u_attack",
+      "1_character_u_fishing",
+      "1_character_u_hurt",
+      "1_character_u_idle",
+      "1_character_u_mine",
+      "1_character_u_pickup",
+      "1_character_u_run",
+      "1_character_u_squat",
+      "1_character_u_throw"
+    ],
+    "2_animals": [
+      "2_animals_animals",
+      "2_animals_butterfly_fly",
+      "2_animals_chick_run",
+      "2_animals_chicken_hatch",
+      "2_animals_chicken_idle",
+      "2_animals_chicken_run",
+      "2_animals_cow_run",
+      "2_animals_crab_run",
+      "2_animals_pig_run",
+      "2_animals_piglet_run"
+    ],
+    "3_enemies": [
+      "3_enemies_1_goblin_d_idle",
+      "3_enemies_1_goblin_d_run",
+      "3_enemies_1_goblin_goblin",
+      "3_enemies_1_goblin_s_idle",
+      "3_enemies_1_goblin_s_run",
+      "3_enemies_1_goblin_u_idle",
+      "3_enemies_1_goblin_u_run",
+      "3_enemies_2_skeleton_d_idle",
+      "3_enemies_2_skeleton_d_run",
+      "3_enemies_2_skeleton_s_idle",
+      "3_enemies_2_skeleton_s_run",
+      "3_enemies_2_skeleton_skeleton",
+      "3_enemies_2_skeleton_u_idle",
+      "3_enemies_2_skeleton_u_run",
+      "3_enemies_3_elder_d_idle",
+      "3_enemies_3_elder_d_run",
+      "3_enemies_3_elder_elder",
+      "3_enemies_3_elder_s_idle",
+      "3_enemies_3_elder_s_run",
+      "3_enemies_3_elder_u_idle",
+      "3_enemies_3_elder_u_run",
+      "3_enemies_4_mimic_attack",
+      "3_enemies_4_mimic_idle",
+      "3_enemies_4_mimic_mimic",
+      "3_enemies_5_slime_attack",
+      "3_enemies_5_slime_idle",
+      "3_enemies_5_slime_slime",
+      "3_enemies_6_eye_down",
+      "3_enemies_6_eye_eye",
+      "3_enemies_6_eye_side",
+      "3_enemies_6_eye_up",
+      "3_enemies_enemies"
+    ],
+    "4_gui": [
+      "4_gui_effects_float",
+      "4_gui_effects_heart",
+      "4_gui_effects_ripples",
+      "4_gui_effects_shine",
+      "4_gui_effects_spark",
+      "4_gui_effects_water",
+      "4_gui_effects",
+      "4_gui_gui",
+      "4_gui_iconset"
+    ],
+    "5_tiles": [
+      "5_tiles_tileset"
+    ]
+  },
+  "phaser_config": {
+    "load_method": "image",
+    "load_code_template": "this.load.image(KEY, 'assets/free-retro-tiny-farm/' + FILE);",
+    "usage_template": "this.add.image(x, y, KEY);"
+  }
+}
